@@ -7,6 +7,7 @@
 | Skill | 用途 |
 | --- | --- |
 | [video-download](skills/video-download/SKILL.md) | 在 Chrome 中定位网页视频，检查来源，下载已获授权的直连、HLS 或 DASH 点播，并合成 MP4 或 MKV。 |
+| [jianying-draft](skills/jianying-draft/SKILL.md) | 用 Python 生成可编辑的剪映专业版草稿，支持多段素材拼接、字幕、转场、关键帧和模板替换。 |
 
 ## 使用视频下载
 
@@ -21,6 +22,19 @@ python -X utf8 skills/video-download/scripts/download.py "播放页URL" -o "成�
 第二条命令只检查来源。第三条命令会下载并合并视频，不覆盖已有文件。也可以将整个 [video-download 目录](skills/video-download/) 安装到个人技能目录，使用 `$video-download` 调用。
 
 运行 `python tests/test_video_download.py -v` 可用本机生成的无声样片验证下载和合并流程。测试页面只在本机提供服务。
+
+## 使用剪映草稿
+
+将整个 [jianying-draft 目录](skills/jianying-draft/) 安装到个人技能目录。首次使用时，在运行脚本的 Python 环境中安装 `pyJianYingDraft`。可在仓库根目录查询当前版本支持的转场。
+
+```powershell
+python -m pip install pyJianYingDraft
+python skills/jianying-draft/scripts/list_metadata.py transitions --search 故障
+```
+
+> 用 `$jianying-draft` 把这两段视频按顺序拼接，导入我提供的 SRT 字幕，保存为新的剪映草稿。
+
+默认只生成草稿。素材需保留在草稿引用的路径，方便在剪映中继续编辑。详见[顺序拼接示例](skills/jianying-draft/references/recipes.md)和[版本兼容说明](skills/jianying-draft/references/compatibility.md)。
 
 ## 目录
 
