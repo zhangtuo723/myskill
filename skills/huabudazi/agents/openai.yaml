@@ -1,0 +1,4 @@
+interface:
+  display_name: "画布搭子"
+  short_description: "使用画布搭子 CLI 生成、修改、截图检查和导出 React 设计稿"
+  default_prompt: "请用 $huabudazi 在本地画布上设计一版手机登录页并检查预览。"

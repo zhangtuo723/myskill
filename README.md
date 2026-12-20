@@ -8,6 +8,19 @@
 | --- | --- |
 | [video-download](skills/video-download/SKILL.md) | 在 Chrome 中定位网页视频，检查来源，下载已获授权的直连、HLS 或 DASH 点播，并合成 MP4 或 MKV。 |
 | [jianying-draft](skills/jianying-draft/SKILL.md) | 用 Python 生成可编辑的剪映专业版草稿，支持多段素材拼接、字幕、转场、关键帧和模板替换。 |
+| [huabudazi](skills/huabudazi/SKILL.md) | 使用画布搭子 CLI 打开独立画布，按项目主题生成和修改 React 页面，检查预览并导出设计稿。 |
+
+## 使用画布搭子
+
+[huabudazi](skills/huabudazi/) 是 [画布搭子 CLI](https://github.com/zhangtuo723/huabudazi) 的配套 Skill。先按 CLI 仓库的说明安装 0.3.2 或更新版本的画布搭子，再在本仓库根目录执行下面的命令。使用当前源码目录运行 CLI 时，可将命令中的 `huabudazi` 换成 `node "画布搭子仓库路径/bin/huabudazi.js"`。
+
+```sh
+huabudazi skill install --from .
+```
+
+新开一个 Codex 会话，用 `$huabudazi` 调用。Agent 会打开项目专属链接、按页面显示进度，并复用项目设计系统。
+
+> 用 `$huabudazi` 新建一个旅行日记画布，用山野青苔主题设计路线列表和详情页，检查首屏和跳转。
 
 ## 使用视频下载
 
