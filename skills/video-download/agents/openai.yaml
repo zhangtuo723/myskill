@@ -1,0 +1,4 @@
+interface:
+  display_name: "网页视频下载"
+  short_description: "通过 Chrome 定位网页视频，下载点播分片并合并为单个视频"
+  default_prompt: "请用 $video-download 从我提供的播放页下载已获授权的视频，合并并核对成片时长。"
