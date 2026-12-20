@@ -12,11 +12,16 @@
 
 ## 使用画布搭子
 
-[huabudazi](skills/huabudazi/) 是 [画布搭子 CLI](https://github.com/zhangtuo723/huabudazi) 的配套 Skill。先按 CLI 仓库的说明安装 0.3.2 或更新版本的画布搭子，再在本仓库根目录执行下面的命令。使用当前源码目录运行 CLI 时，可将命令中的 `huabudazi` 换成 `node "画布搭子仓库路径/bin/huabudazi.js"`。
+[画布搭子 Skill](skills/huabudazi/) 帮设计师用 AI 生成可交互的设计稿，改稿后将静态页面、素材和 React 源码一起交给研发。[查看演示](https://zhangtuo723.github.io/huabudazi-site/demo/) · [设计教程](https://zhangtuo723.github.io/huabudazi-site/guide/) · [npm 安装包](https://www.npmjs.com/package/huabudazi)
+
+安装 Git、Node.js 22.13 或更高版本和 npm 后，运行以下命令。已全局安装画布搭子 0.3.2 或更高版本时，直接执行第二行。
 
 ```sh
-huabudazi skill install --from .
+npm install -g huabudazi
+huabudazi skill install
 ```
+
+安装器从这个公开仓库的 `main` 分支读取 Skill，无需登录 GitHub。若已克隆本仓库，也可以在仓库根目录运行 `huabudazi skill install --from .`。
 
 新开一个 Codex 会话，用 `$huabudazi` 调用。Agent 会打开项目专属链接、按页面显示进度，并复用项目设计系统。
 
