@@ -9,6 +9,7 @@
 | [video-download](skills/video-download/SKILL.md) | 在 Chrome 中定位网页视频，检查来源，下载已获授权的直连、HLS 或 DASH 点播，并合成 MP4 或 MKV。 |
 | [jianying-draft](skills/jianying-draft/SKILL.md) | 用 Python 生成可编辑的剪映专业版草稿，支持多段素材拼接、字幕、转场、关键帧和模板替换。 |
 | [huabudazi](skills/huabudazi/SKILL.md) | 使用画布搭子 CLI 打开独立画布，按项目主题生成和修改 React 页面，检查预览并导出设计稿。 |
+| [music-production](skills/music-production/SKILL.md) | 在本地分析歌曲、分离四轨、混音和处理母带，导出 WAV、MP3 和等响度试听报告。 |
 
 ## 使用画布搭子
 
@@ -53,6 +54,20 @@ python skills/jianying-draft/scripts/list_metadata.py transitions --search 故�
 > 用 `$jianying-draft` 把这两段视频按顺序拼接，导入我提供的 SRT 字幕，保存为新的剪映草稿。
 
 默认只生成草稿。素材需保留在草稿引用的路径，方便在剪映中继续编辑。详见[顺序拼接示例](skills/jianying-draft/references/recipes.md)和[版本兼容说明](skills/jianying-draft/references/compatibility.md)。
+
+## 使用音乐后期
+
+将整个 [music-production 目录](skills/music-production/) 安装到个人技能目录，用 `$music-production` 调用。也可以在仓库根目录直接运行脚本。需要 Python 3.10+，并确保命令行能找到 FFmpeg 和 ffprobe。
+
+```powershell
+python -m pip install numpy soundfile scipy
+python -B skills/music-production/scripts/music.py doctor
+python -B skills/music-production/scripts/music.py master "原曲.wav" -o "混音试听" --versions clean clear warm --mp3
+```
+
+输出目录须为新目录。打开其中的 `report.html` 即可切换试听，请保留旁边的试听文件。只有分轨需要额外安装版本匹配的 PyTorch、torchaudio 并准备 HDemucs 权重，详见[使用说明](skills/music-production/SKILL.md)。
+
+> 用 `$music-production` 分析这首歌，保留原文件，导出自然、清晰和温暖三个版本，并生成等响度试听报告。
 
 ## 目录
 

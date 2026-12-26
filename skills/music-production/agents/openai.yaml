@@ -1,0 +1,4 @@
+interface:
+  display_name: "音乐后期工作室"
+  short_description: "在本地分析歌曲、混合分轨、精修母带并导出等响度试听对比"
+  default_prompt: "用 $music-production 分析我的歌曲，保留原文件，导出精修版和等响度试听报告。"
